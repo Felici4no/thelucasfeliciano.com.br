@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Lucas Feliciano",
-  title: "Lucas Feliciano — Creative Practice",
+  title: "Lucas Feliciano",
   description:
     "Multidisciplinary creator in São Paulo, working across architecture, visual expression, music and technology. An archive of creative practice and selected projects.",
   url: "https://thelucasfeliciano.com.br",
