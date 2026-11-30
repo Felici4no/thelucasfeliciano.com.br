@@ -26,7 +26,7 @@ export default function Home() {
               <span className={a.lastName}>Feliciano</span>
             </h1>
             <div className={a.coverBottom}>
-              <div className={a.identityNote}><span className={a.stamp} aria-hidden="true">✳</span><span>São Paulo, Brasil</span></div>
+              <span>São Paulo</span>
               <a href="#sound" className={a.nextPage} aria-label="Some Songs">01 / Some Songs <span>↓</span></a>
             </div>
           </div>

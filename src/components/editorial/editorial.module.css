@@ -436,7 +436,7 @@ a.rowLink:hover .thumbImg {
   padding-top: 18px;
 }
 
-.exhibitionHeader {position:fixed;top:0;left:0;right:0;z-index:90;display:flex;justify-content:space-between;align-items:flex-start;padding:18px var(--gutter);font-size:13px;pointer-events:none;}
+.exhibitionHeader {position:fixed;top:0;left:0;right:0;z-index:90;display:flex;justify-content:flex-end;align-items:flex-start;padding:18px var(--gutter);font-size:13px;pointer-events:none;}
 .exhibitionHeader > * {pointer-events:auto;background:#fff;color:#111;border:1px solid #111;padding:8px 12px;}
 .exhibitionMenu summary {cursor:pointer;list-style:none;text-transform:uppercase;font-weight:600;display:flex;gap:20px;justify-content:space-between;}
 .exhibitionMenu summary::-webkit-details-marker {display:none;}

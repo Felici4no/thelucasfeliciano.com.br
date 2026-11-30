@@ -16,7 +16,6 @@ export function SiteHeader() {
   const pathname = usePathname() ?? '/';
   if (pathname === '/') return (
     <header className={s.exhibitionHeader}>
-      <a href="#home" className={s.brand}>LF.</a>
       <details className={s.exhibitionMenu}>
         <summary>Menu <span aria-hidden="true">+</span></summary>
         <nav aria-label="Chapters">
