@@ -1,3 +1,6 @@
+'use client';
+
+import { usePathname } from 'next/navigation';
 import { CtaLink } from '@/components/ui/CtaLink';
 import { mailtoHref, whatsappHref } from '@/lib/contact';
 import { siteConfig } from '@/lib/seo';
@@ -11,14 +14,16 @@ const channels = [
   { id: 'instagram', label: 'Instagram', meta: '@ofelicianico', href: siteConfig.links.instagram, external: true },
 ].filter((c): c is { id: string; label: string; meta: string; href: string; external: boolean } => Boolean(c));
 
-export function SiteFooter() {
+export function SiteFooter({ inExhibition = false }: { inExhibition?: boolean }) {
+  const pathname = usePathname();
+  if (!inExhibition && pathname === '/') return null;
   return (
-    <footer className={s.footer} id="contact">
-      <h2 className={s.sectionTitle}>
+    <footer className={inExhibition ? s.exhibitionFooter : s.footer} id={inExhibition ? undefined : "contact"}>
+      {!inExhibition && <h2 className={s.sectionTitle}>
         <span style={{ display: 'block' }}>Get in</span>
         <span style={{ display: 'block' }}>touch</span>
-      </h2>
-      {siteConfig.availability && (
+      </h2>}
+      {!inExhibition && siteConfig.availability && (
         <p className={s.lede} style={{ marginTop: 0, marginBottom: 32 }}>
           {siteConfig.availability}. Artistic collaborations, architecture, digital products and systems.
         </p>

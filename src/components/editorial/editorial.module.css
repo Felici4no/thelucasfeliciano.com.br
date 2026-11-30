@@ -435,3 +435,14 @@ a.rowLink:hover .thumbImg {
   gap: 8px 24px;
   padding-top: 18px;
 }
+
+.exhibitionHeader {position:fixed;top:0;left:0;right:0;z-index:90;display:flex;justify-content:space-between;align-items:flex-start;padding:18px var(--gutter);font-size:13px;pointer-events:none;}
+.exhibitionHeader > * {pointer-events:auto;background:#fff;color:#111;border:1px solid #111;padding:8px 12px;}
+.exhibitionMenu summary {cursor:pointer;list-style:none;text-transform:uppercase;font-weight:600;display:flex;gap:20px;justify-content:space-between;}
+.exhibitionMenu summary::-webkit-details-marker {display:none;}
+.exhibitionMenu[open] summary span {transform:rotate(45deg);}
+.exhibitionMenu nav {min-width:210px;display:grid;margin-top:12px;}
+.exhibitionMenu nav a {display:flex;gap:16px;padding:12px 4px;border-top:1px solid #ccc;font-size:16px;}
+.exhibitionMenu nav a:hover {color:var(--accent);}
+.exhibitionMenu nav a span {font-size:12px;}
+.exhibitionFooter {margin-top:32px;padding-bottom:32px;}
