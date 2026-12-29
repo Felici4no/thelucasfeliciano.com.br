@@ -30,6 +30,42 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "ohtake",
+    name: "ohtake",
+    subtitle: "Digital archive for the ohtake architecture studio — an interactive map and a decade timeline of ~200 works.",
+    type: "Professional work / Web Platform / Archive",
+    status: "Professional work / Live",
+    role: "Software Engineer",
+    description:
+      "Website and digital archive for ohtake — the São Paulo architecture and design studio founded by Ruy Ohtake and continued by his son Rodrigo Ohtake. A bilingual (EN/PT) catalogue of roughly 200 works, browsable by category, placed on an interactive map, and laid out along a timeline by decade.",
+    problem:
+      "Decades of architecture — houses, hotels, cultural and public buildings — were scattered across sources, with no single place to explore the studio's body of work by where it stands or when it was built.",
+    whatIBuilt:
+      "A content-driven archive with project pages, category filters and search; a clustered interactive map that pins public buildings to the exact building and other works to their city; and a timeline that lays out every project by year of construction across the 1960s–2020s.",
+    result: "Live at ohtake.com.br.",
+    stack: ["Next.js", "React", "TypeScript", "Vector Maps (OpenFreeMap)", "i18n (EN/PT)"],
+    tier: "selected",
+    link: "/projects/ohtake",
+    demo: "https://ohtake.com.br/",
+    image: {
+      src: "/projects/ohtake/cover.jpg",
+      alt: "ohtake home page with Hotel Unique at dusk beneath the ohtake wordmark",
+      caption: "Home · the ohtake studio archive",
+    },
+    gallery: [
+      {
+        src: "/projects/ohtake/map.jpg",
+        alt: "Interactive map of ohtake projects across Brazil, clustered by location, with category filters and a legend",
+        caption: "Map · each work pinned to its building or city",
+      },
+      {
+        src: "/projects/ohtake/timeline.jpg",
+        alt: "Timeline of ohtake projects organized by decade from the 1960s onward, each card with a year badge",
+        caption: "Timeline · ~200 works by year of construction",
+      },
+    ],
+  },
+  {
     id: "upay3food",
     name: "UPAY3FOOD",
     subtitle: "Unit pricing for food delivery: the food, the fees and the difference to the cheapest option.",

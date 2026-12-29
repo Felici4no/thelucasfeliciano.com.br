@@ -2,6 +2,8 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { projects } from '@/data/projects';
 import { Exhibition } from '@/components/practice/Exhibition';
+import { FeaturedProject } from '@/components/practice/FeaturedProject';
+import { ProjectShelf } from '@/components/practice/ProjectShelf';
 import { MusicShelf } from '@/components/practice/MusicShelf';
 import { SiteFooter } from '@/components/editorial/SiteFooter';
 import a from './practice.module.css';
@@ -69,9 +71,27 @@ export default function Home() {
         </div>
       </section>
 
+      <section id="ohtake" data-sheet className={`${a.sheet} ${a.featuredSheet}`}>
+        <div className={a.paper}>
+          <FeaturedProject
+            number="03"
+            eyebrow="Featured — Professional work"
+            name="ohtake"
+            subtitle="Digital archive for the ohtake architecture studio — around 200 works on an interactive map and a timeline by decade. Ruy Ohtake & Rodrigo Ohtake, São Paulo."
+            caseHref="/projects/ohtake"
+            liveHref="https://ohtake.com.br/"
+            covers={[
+              { src: '/projects/ohtake/cover.jpg', alt: 'ohtake home page with Hotel Unique at dusk', label: 'Home' },
+              { src: '/projects/ohtake/map.jpg', alt: 'Interactive map of ohtake works across Brazil', label: 'Map' },
+              { src: '/projects/ohtake/timeline.jpg', alt: 'Timeline of ohtake works by decade', label: 'Timeline' },
+            ]}
+          />
+        </div>
+      </section>
+
       <section id="selected" data-sheet className={`${a.sheet} ${a.techSheet}`}>
         <div className={a.paper}>
-          <ChapterTitle number="03">Art of<br/>Technology.</ChapterTitle>
+          <ChapterTitle number="04">Art of<br/>Technology.</ChapterTitle>
           <div className={a.projectGallery}>
             {selected.map((project, index) => (
               <Link className={a.projectTile} href={project.link} key={project.id}>
@@ -87,10 +107,8 @@ export default function Home() {
 
       <section id="archive" data-sheet className={`${a.sheet} ${a.archiveSheet}`}>
         <div className={a.paper}>
-          <ChapterTitle number="04">Archive</ChapterTitle>
-          <ul className={a.archiveList}>
-            {archive.map(project => <li key={project.id}><Link href={project.link}><span>{project.year ?? '—'}</span><strong>{project.name}</strong><small>{project.type}</small><span>↗</span></Link></li>)}
-          </ul>
+          <ChapterTitle number="05">Archive</ChapterTitle>
+          <ProjectShelf items={archive} blurb="The whole archive, as covers. Toss them around, line them up, open one." />
           <nav className={a.archiveLinks} aria-label="More work">
             <Link href="/about">About ↗</Link><Link href="/logbook">Logbook ↗</Link><Link href="/portfolio">Digital projects ↗</Link><a href="https://www.youtube.com/@Felica-The-Impossible/releases" target="_blank" rel="noreferrer">Music archive ↗</a>
           </nav>
@@ -99,7 +117,7 @@ export default function Home() {
 
       <section id="contact" data-sheet className={`${a.sheet} ${a.contactSheet}`}>
         <div className={a.paper}>
-          <ChapterTitle number="05">Contact</ChapterTitle>
+          <ChapterTitle number="06">Contact</ChapterTitle>
           <SiteFooter inExhibition/>
         </div>
       </section>

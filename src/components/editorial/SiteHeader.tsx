@@ -19,8 +19,8 @@ export function SiteHeader() {
       <details className={s.exhibitionMenu}>
         <summary>Menu <span aria-hidden="true">+</span></summary>
         <nav aria-label="Chapters">
-          {['Home', 'Some Songs', 'Technology of Art', 'Art of Technology', 'Archive', 'Contact'].map((label, i) => (
-            <a href={`#${['home','sound','space','selected','archive','contact'][i]}`} key={label} onClick={event => event.currentTarget.closest('details')?.removeAttribute('open')}><span>0{i}</span>{label}</a>
+          {['Home', 'Some Songs', 'Technology of Art', 'ohtake', 'Art of Technology', 'Archive', 'Contact'].map((label, i) => (
+            <a href={`#${['home','sound','space','ohtake','selected','archive','contact'][i]}`} key={label} onClick={event => event.currentTarget.closest('details')?.removeAttribute('open')}><span>0{i}</span>{label}</a>
           ))}
         </nav>
       </details>
