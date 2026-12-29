@@ -57,8 +57,8 @@
 .projectGallery { max-width:1440px; margin:auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(18px,3vw,40px); }
 .projectTile { display:block; min-width:0; }
 .projectVisual { position:relative; aspect-ratio:4 / 3; overflow:hidden; background:#c5e632; color:#101511; display:grid; align-items:end; }
-.projectVisual img { object-fit:cover; transition:transform .4s; }
-.projectTile:hover img { transform:scale(1.045); }
+.projectVisual img { object-fit:cover; filter:grayscale(1) contrast(1.05); transition:transform .4s, filter .45s ease; }
+.projectTile:hover img { transform:scale(1.045); filter:grayscale(0) contrast(1); }
 .projectVisual > span { font-size:clamp(1.6rem,3vw,3rem); font-weight:800; letter-spacing:-.06em; line-height:.9; padding:20px; overflow-wrap:anywhere; }
 .projectCaption { display:grid; gap:6px; padding-top:13px; }
 .projectCaption > span { font-size:12px; }
@@ -159,7 +159,8 @@
 .cover:focus-visible { outline:2px solid #f0a515; outline-offset:5px; }
 .coverArt { position:relative; aspect-ratio:3/4; background:var(--sheet-ink,#111); box-shadow:0 10px 30px rgba(0,0,0,.18), inset 0 0 0 1px color-mix(in srgb, var(--sheet-ink,#111) 8%, transparent); overflow:hidden; transition:box-shadow .3s ease; }
 .cover:hover .coverArt, .cover:focus-visible .coverArt { box-shadow:0 26px 60px rgba(0,0,0,.28), inset 0 0 0 1px color-mix(in srgb, var(--sheet-ink,#111) 8%, transparent); }
-.coverArt img { object-fit:cover; }
+.coverArt img { object-fit:cover; filter:grayscale(1) contrast(1.05); transition:filter .45s ease; }
+.cover:hover .coverArt img, .cover:focus-visible .coverArt img { filter:grayscale(0) contrast(1); }
 .coverCta { position:absolute; top:10px; right:10px; font-size:10px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; padding:5px 9px; border-radius:30px; background:var(--sheet-bg,#fff); color:var(--sheet-ink,#111); opacity:0; transform:translateY(-5px); transition:opacity .25s ease, transform .25s ease; pointer-events:none; }
 .cover:hover .coverCta, .cover:focus-visible .coverCta { opacity:1; transform:translateY(0); }
 .coverFallback { position:absolute; inset:0; display:flex; align-items:flex-end; padding:14px; font-size:clamp(15px,1.4vw,22px); font-weight:800; letter-spacing:-.03em; line-height:1; color:var(--sheet-bg,#fff); }

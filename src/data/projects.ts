@@ -347,6 +347,11 @@ export const projects: Project[] = [
     tier: "selected",
     link: "/projects/puro-suco-indie",
     demo: "https://www.purosucoindie.com.br/",
+    image: {
+      src: "/projects/puro-suco-indie/cover.jpg",
+      alt: "Puro Suco Indie home page with the headline \"Espremendo até o puro suco\"",
+      caption: "Home · Puro Suco Indie",
+    },
   },
   {
     id: "alimapa",
@@ -422,6 +427,11 @@ export const projects: Project[] = [
     tier: "other",
     link: "/projects/apf-fonoaudiologia",
     demo: "https://dreamy-gingersnap-6a3b73.netlify.app/",
+    image: {
+      src: "/projects/apf-fonoaudiologia/cover.jpg",
+      alt: "APF Fonoaudiologia clinic landing page with specialities and scheduling",
+      caption: "Landing page · APF Fonoaudiologia",
+    },
   },
   {
     id: "mygesto",
@@ -442,6 +452,11 @@ export const projects: Project[] = [
     tier: "other",
     link: "/projects/mygesto",
     demo: "https://mygesto.vercel.app/",
+    image: {
+      src: "/projects/mygesto/cover.jpg",
+      alt: "MyGesto home page — \"Um cartão digital com alma física\"",
+      caption: "Home · MyGesto MVP",
+    },
   },
   {
     id: "snake-battle",
@@ -462,6 +477,11 @@ export const projects: Project[] = [
     tier: "other",
     link: "/projects/snake-battle",
     demo: "https://snakeon.vercel.app/",
+    image: {
+      src: "/projects/snake-battle/cover.jpg",
+      alt: "Snake Battle start menu with a name field and Battle, Ranking and Credits buttons",
+      caption: "Start menu · Snake Battle",
+    },
   },
   {
     id: "orbita",
