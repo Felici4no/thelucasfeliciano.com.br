@@ -71,6 +71,7 @@ export function ProjectShelf({
       <div className={styles.shelfBar}>
         <p>{blurb}</p>
         <div className={styles.shelfTools}>
+          <span className={styles.shelfCount}>{items.length} works</span>
           <button type="button" data-mode data-on={mode === 'orbit'} onClick={() => setMode('orbit')}>Orbit</button>
           <button type="button" data-mode data-on={mode === 'grid'} onClick={() => setMode('grid')}>Grid</button>
           <button type="button" onClick={() => setSeed(s => s + 1)} disabled={mode === 'grid'}>Shuffle ↻</button>
@@ -97,7 +98,8 @@ export function ProjectShelf({
               <div className={styles.coverArt}>
                 {item.image
                   ? <Image src={item.image.src} alt={item.image.alt} fill sizes="(max-width: 800px) 40vw, 15vw" unoptimized />
-                  : <span>{item.name}</span>}
+                  : <span className={styles.coverFallback}>{item.name}</span>}
+                <span className={styles.coverCta} aria-hidden="true">View ↗</span>
               </div>
               <div className={styles.coverMeta}><b>{item.name}</b><span>{item.year ?? '—'}</span></div>
             </Link>
